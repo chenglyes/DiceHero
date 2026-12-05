@@ -1,0 +1,24 @@
+# Normalize text files to LF in the repository
+* text=auto eol=lf
+
+# Unity text assets
+*.cs      text eol=lf
+*.shader  text eol=lf
+*.json    text eol=lf
+*.unity   text eol=lf
+*.prefab  text eol=lf
+*.asset   text eol=lf
+*.mat     text eol=lf
+*.meta    text eol=lf
+*.md      text eol=lf
+*.txt     text eol=lf
+
+# Binary assets
+*.png     binary
+*.jpg     binary
+*.jpeg    binary
+*.psd     binary
+*.tga     binary
+*.dll     binary
+*.exe     binary
+*.zip     binary

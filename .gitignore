@@ -1,0 +1,79 @@
+# ---------------------------------------------------------------
+# Unity generated / local-only folders
+# ---------------------------------------------------------------
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# ---------------------------------------------------------------
+# Unity / IDE generated files
+# ---------------------------------------------------------------
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+*.apk
+*.aab
+*.unitypackage
+*.unitypackage.meta
+crashlytics-build.properties
+
+# ---------------------------------------------------------------
+# Plastic SCM (original VCS of this project)
+# ---------------------------------------------------------------
+/.plastic/
+/ignore.conf
+
+# ---------------------------------------------------------------
+# IDE / editor
+# ---------------------------------------------------------------
+/.vs/
+/.idea/
+/.vscode/
+*.tmp
+*.bak
+*.swp
+
+# ---------------------------------------------------------------
+# OS
+# ---------------------------------------------------------------
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ---------------------------------------------------------------
+# Jam scratch folders (unreferenced by the main game)
+# ---------------------------------------------------------------
+/Assets/Temp/
+/Assets/TempCGL/
+/Assets/TempJLY/
+/Assets/Temp.meta
+/Assets/TempCGL.meta
+/Assets/TempJLY.meta
+
+# ---------------------------------------------------------------
+# Third-party paid art package.
+# The main game does not reference it; it is not redistributed here.
+# Buy it from the Unity Asset Store if you want the DEMO scene to work.
+# ---------------------------------------------------------------
+/Assets/Modular Cards DEMO/
+/Assets/Modular Cards DEMO.meta

@@ -1,0 +1,260 @@
+{
+    "enemyList": [
+        {
+            "id": 1,
+            "blood": 40,
+            "attack": 3,
+            "name": "Boss1",
+            "description": "Description.",
+            "resourceName": "",
+            "AbilityList": [
+                {
+                    "Abilities": [
+                        {
+                            "charge": 0,
+                            "type": "move_soldier",
+                            "param0": 1,
+                            "param1": 0
+                        }
+                    ]
+                },
+                {
+                    "Abilities": [
+                        {
+                            "charge": 0,
+                            "type": "enemy_heal",
+                            "param0": 5,
+                            "param1": 0
+                        }
+                    ]
+                },
+                {
+                    "Abilities": [
+                        {
+                            "charge": 0,
+                            "type": "enemy_harm",
+                            "param0": 3,
+                            "param1": 0
+                        }
+                    ]
+                },
+                {
+                    "Abilities": [
+                        {
+                            "charge": 0,
+                            "type": "enemy_healall",
+                            "param0": 2,
+                            "param1": 0
+                        }
+                    ]
+                },
+                {
+                    "Abilities": [
+                        {
+                            "charge": 5,
+                            "type": "upgrade_soldier",
+                            "param0": 1,
+                            "param1": 2
+                        }
+                    ]
+                },
+                {
+                    "Abilities": [
+                        {
+                            "charge": 5,
+                            "type": "upgrade_soldier",
+                            "param0": 1,
+                            "param1": 0
+                        }
+                    ]
+                },
+                {
+                    "Abilities": [
+                        {
+                            "charge": 2,
+                            "type": "generate_soldier",
+                            "param0": 1,
+                            "param1": 0
+                        }
+                    ]
+                },
+                {
+                    "Abilities": [
+                        {
+                            "charge": 0,
+                            "type": "Abandon_cards",
+                            "param0": 1,
+                            "param1": 0
+                        }
+                    ]
+                },
+                {
+                    "Abilities": [
+                        {
+                            "charge": 0,
+                            "type": "Abandon_cards",
+                            "param0": 1,
+                            "param1": 0
+                        },
+                        {
+                            "charge": 0,
+                            "type": "Add_soldier_attack",
+                            "param0": 1,
+                            "param1": 0
+                        }
+                    ]
+                },
+                {
+                    "Abilities": [
+                        {
+                            "charge": 0,
+                            "type": "minus_interest",
+                            "param0": 1,
+                            "param1": 0
+                        }
+                    ]
+                },
+                {
+                    "Abilities": [
+                        {
+                            "charge": 0,
+                            "type": "steal_money",
+                            "param0": 6,
+                            "param1": 0
+                        }
+                    ]
+                },
+                {
+                    "Abilities": [
+                        {
+                            "charge": 0,
+                            "type": "multiple",
+                            "param0": 2,
+                            "param1": 0
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "blood": 50,
+            "attack": 3,
+            "name": "Boss2",
+            "description": "Description.",
+            "resourceName": "",
+            "AbilityList": [
+                {
+                    "Abilities": [
+                        {
+                            "charge": 0,
+                            "type": "Abandon_playercards",
+                            "param0": 1,
+                            "param1": 1
+                        }
+                    ]
+                },
+                {
+                    "Abilities": [
+                        {
+                            "charge": 0,
+                            "type": "Abandon_playercards",
+                            "param0": 1,
+                            "param1": 1
+                        }
+                    ]
+                },
+                {
+                    "Abilities": [
+                        {
+                            "charge": 0,
+                            "type": "soldier_attack",
+                            "param0": 0,
+                            "param1": 0
+                        }
+                    ]
+                },
+                {
+                    "Abilities": [
+                        {
+                            "charge": 0,
+                            "type": "soldier_attack",
+                            "param0": 0,
+                            "param1": 0
+                        }
+                    ]
+                },
+                {
+                    "Abilities": [
+                        {
+                            "charge": 0,
+                            "type": "generate_soldier",
+                            "param0": 1,
+                            "param1": 2
+                        }
+                    ]
+                },
+                {
+                    "Abilities": [
+                        {
+                            "charge": 0,
+                            "type": "generate_soldier",
+                            "param0": 1,
+                            "param1": 0
+                        }
+                    ]
+                },
+                {
+                    "Abilities": [
+                        {
+                            "charge": 0,
+                            "type": "soldier_attack",
+                            "param0": 0,
+                            "param1": 0
+                        }
+                    ]
+                },
+                {
+                "Abilities": [
+                        {
+                            "charge": 0,
+                            "type": "enemy_healall",
+                            "param0": 9,
+                            "param1": 0
+                        }
+                    ]
+                },
+                {
+                    "Abilities": [
+                        {
+                            "charge": 0,
+                            "type": "steal_money",
+                            "param0": 6,
+                            "param1": 10
+                        }
+                    ]
+                },
+                {
+                    "Abilities": [
+                        {
+                            "charge": 0,
+                            "type": "enemy_harm",
+                            "param0": 11,
+                            "param1": 0
+                        }
+                    ]
+                },
+                {
+                    "Abilities": [
+                        {
+                            "charge": 0,
+                            "type": "enemy_healall",
+                            "param0": 11,
+                            "param1": 0
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

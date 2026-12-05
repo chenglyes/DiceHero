@@ -1,0 +1,3806 @@
+{
+    "cardList": [
+        {
+            "id": 1,
+            "seat": 1,
+            "price": 5,
+            "rarity": 0,
+            "type": 1,
+            "name": "新手套牌1",
+            "description": "Description.",
+            "resourceName": "",
+            "activeAbilities": [
+                {
+                    "charge": 0,
+                    "type": "money",
+                    "param0": 1,
+                    "param1": 0
+                }
+            ],
+            "passiveAbilities": [
+                {
+                    "charge": 0,
+                    "type": "money",
+                    "param0": 1,
+                    "param1": 0
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "seat": 2,
+            "price": 5,
+            "rarity": 0,
+            "type": 1,
+            "name": "新手套牌2",
+            "description": "Description.",
+            "resourceName": "",
+            "activeAbilities": [
+                {
+                    "charge": 0,
+                    "type": "money",
+                    "param0": 1,
+                    "param1": 0
+                }
+            ],
+            "passiveAbilities": [
+                {
+                    "charge": 0,
+                    "type": "money",
+                    "param0": 1,
+                    "param1": 0
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "seat": 3,
+            "price": 5,
+            "rarity": 0,
+            "type": 1,
+            "name": "新手套牌3",
+            "description": "Description.",
+            "resourceName": "",
+            "activeAbilities": [
+                {
+                    "charge": 0,
+                    "type": "money",
+                    "param0": 1,
+                    "param1": 0
+                }
+            ],
+            "passiveAbilities": [
+                {
+                    "charge": 0,
+                    "type": "money",
+                    "param0": 1,
+                    "param1": 0
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "seat": 4,
+            "price": 5,
+            "rarity": 0,
+            "type": 1,
+            "name": "新手套牌4",
+            "description": "Description.",
+            "resourceName": "",
+            "activeAbilities": [
+                {
+                    "charge": 0,
+                    "type": "money",
+                    "param0": 1,
+                    "param1": 0
+                }
+            ],
+            "passiveAbilities": [
+                {
+                    "charge": 0,
+                    "type": "money",
+                    "param0": 1,
+                    "param1": 0
+                }
+            ]
+        },
+        {
+            "id": 5,
+            "seat": 5,
+            "price": 5,
+            "rarity": 0,
+            "type": 1,
+            "name": "新手套牌5",
+            "description": "Description.",
+            "resourceName": "",
+            "activeAbilities": [
+                {
+                    "charge": 0,
+                    "type": "money",
+                    "param0": 1,
+                    "param1": 0
+                }
+            ],
+            "passiveAbilities": [
+                {
+                    "charge": 0,
+                    "type": "money",
+                    "param0": 1,
+                    "param1": 0
+                }
+            ]
+        },
+        {
+            "id": 6,
+            "seat": 6,
+            "price": 5,
+            "rarity": 0,
+            "type": 1,
+            "name": "新手套牌6",
+            "description": "Description.",
+            "resourceName": "",
+            "activeAbilities": [
+                {
+                    "charge": 0,
+                    "type": "money",
+                    "param0": 1,
+                    "param1": 0
+                }
+            ],
+            "passiveAbilities": [
+                {
+                    "charge": 0,
+                    "type": "money",
+                    "param0": 1,
+                    "param1": 0
+                }
+            ]
+        },
+        {
+            "id": 7,
+            "seat": 7,
+            "price": 5,
+            "rarity": 0,
+            "type": 1,
+            "name": "新手套牌7",
+            "description": "Description.",
+            "resourceName": "",
+            "activeAbilities": [
+                {
+                    "charge": 0,
+                    "type": "money",
+                    "param0": 3,
+                    "param1": 0
+                }
+            ],
+            "passiveAbilities": [
+                {
+                    "charge": 0,
+                    "type": "money",
+                    "param0": 2,
+                    "param1": 0
+                }
+            ]
+        },
+        {
+            "id": 8,
+            "seat": 8,
+            "price": 5,
+            "rarity": 0,
+            "type": 1,
+            "name": "新手套牌8",
+            "description": "Description.",
+            "resourceName": "",
+            "activeAbilities": [
+                {
+                    "charge": 0,
+                    "type": "money",
+                    "param0": 3,
+                    "param1": 0
+                }
+            ],
+            "passiveAbilities": [
+                {
+                    "charge": 0,
+                    "type": "money",
+                    "param0": 2,
+                    "param1": 0
+                }
+            ]
+        },
+        {
+            "id": 9,
+            "seat": 9,
+            "price": 5,
+            "rarity": 0,
+            "type": 1,
+            "name": "新手套牌9",
+            "description": "Description.",
+            "resourceName": "",
+            "activeAbilities": [
+                {
+                    "charge": 0,
+                    "type": "interest",
+                    "param0": 1,
+                    "param1": 0
+                }
+            ],
+            "passiveAbilities": [
+                {
+                    "charge": 0,
+                    "type": "money",
+                    "param0": 3,
+                    "param1": 0
+                }
+            ]
+        },
+        {
+            "id": 10,
+            "seat": 10,
+            "price": 5,
+            "rarity": 0,
+            "type": 1,
+            "name": "新手套牌10",
+            "description": "Description.",
+            "resourceName": "",
+            "activeAbilities": [
+                {
+                    "charge": 0,
+                    "type": "interest",
+                    "param0": 1,
+                    "param1": 0
+                }
+            ],
+            "passiveAbilities": [
+                {
+                    "charge": 0,
+                    "type": "money",
+                    "param0": 4,
+                    "param1": 0
+                }
+            ]
+        },
+        {
+            "id": 11,
+            "seat": 11,
+            "price": 5,
+            "rarity": 0,
+            "type": 1,
+            "name": "新手套牌11",
+            "description": "Description.",
+            "resourceName": "",
+            "activeAbilities": [
+                {
+                    "charge": 0,
+                    "type": "interest",
+                    "param0": 1,
+                    "param1": 0
+                }
+            ],
+            "passiveAbilities": [
+                {
+                    "charge": 0,
+                    "type": "money",
+                    "param0": 5,
+                    "param1": 0
+                }
+            ]
+        },
+        {
+            "id": 12,
+            "seat": 12,
+            "price": 5,
+            "rarity": 0,
+            "type": 1,
+            "name": "新手套牌12",
+            "description": "Description.",
+            "resourceName": "",
+            "activeAbilities": [
+                {
+                    "charge": 0,
+                    "type": "money",
+                    "param0": 6,
+                    "param1": 0
+                },
+                {
+                    "charge": 0,
+                    "type": "attack",
+                    "param0": 7,
+                    "param1": 0
+                }
+            ],
+            "passiveAbilities": [
+                {
+                    "charge": 0,
+                    "type": "money",
+                    "param0": 6,
+                    "param1": 0
+                }
+            ]
+        },
+       
+   
+ 
+    {
+        "id": 101,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 3,
+        "seat": 1,
+        "type": 0,
+        "resourceName": "icon_addcoin",
+        "description": "获得金币",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "money",
+                "param0": 1.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 1
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 1
+            }
+        ]
+    },
+    {
+        "id": 102,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 3,
+        "seat": 1,
+        "type": 0,
+        "resourceName": "icon_heal",
+        "description": "治疗",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "heal",
+                "param0": 1.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 1
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 1
+            }
+        ]
+    },
+    {
+        "id": 103,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 3,
+        "seat": 1,
+        "type": 0,
+        "resourceName": "icon_attack",
+        "description": "攻击",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "attack",
+                "param0": 1.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 1
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 1
+            }
+        ]
+    },
+    {
+        "id": 104,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 3,
+        "seat": 1,
+        "type": 0,
+        "resourceName": "icon_refresh",
+        "description": "获得一次刷新机会",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "refresh",
+                "param0": 1.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 1
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 1
+            }
+        ]
+    },
+    {
+        "id": 105,
+        "name": 0.0,
+        "rarity": 1,
+        "price": 6,
+        "seat": 1,
+        "type": 0,
+        "resourceName": "icon_critical",
+        "description": "增加暴击率",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "critical_probability",
+                "param0": 0.05,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 2
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 2
+            }
+        ]
+    },
+    {
+        "id": 106,
+        "name": 0.0,
+        "rarity": 1,
+        "price": 6,
+        "seat": 1,
+        "type": 0,
+        "resourceName": "icon_switch",
+        "description": "结果移动,0左边，1右边",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "arrow",
+                "param0": 0.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 2
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 2
+            }
+        ]
+    },
+    {
+        "id": 107,
+        "name": 0.0,
+        "rarity": 1,
+        "price": 6,
+        "seat": 1,
+        "type": 0,
+        "resourceName": "icon_switch",
+        "description": "结果移动,0左边，1右边",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "arrow",
+                "param0": 1.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 2
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 2
+            }
+        ]
+    },
+    {
+        "id": 108,
+        "name": 0.0,
+        "rarity": 2,
+        "price": 10,
+        "seat": 1,
+        "type": 0,
+        "resourceName": "icon_switch",
+        "description": "触发场地y的效果",
+        "activeAbilities": [
+            {
+                "charge": 2,
+                "type": "effection_trigger",
+                "param0": 7.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 3
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 3
+            }
+        ]
+    },
+    {
+        "id": 109,
+        "name": 0.0,
+        "rarity": 2,
+        "price": 10,
+        "seat": 1,
+        "type": 0,
+        "resourceName": "icon_switch",
+        "description": "场地x与y互换",
+        "activeAbilities": [
+            {
+                "charge": 4,
+                "type": "effection_change",
+                "param0": 2.0,
+                "param1": 11.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 3
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 3
+            }
+        ]
+    },
+    {
+        "id": 110,
+        "name": 0.0,
+        "rarity": 2,
+        "price": 10,
+        "seat": 1,
+        "type": 0,
+        "resourceName": "icon_refresh",
+        "description": "获得重新投掷的机会",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "reroll",
+                "param0": 1.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 3
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 3
+            }
+        ]
+    },
+    {
+        "id": 111,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 3,
+        "seat": 2,
+        "type": 0,
+        "resourceName": "icon_addcoin",
+        "description": "获得金币",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "money",
+                "param0": 1.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 1
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 1
+            }
+        ]
+    },
+    {
+        "id": 112,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 3,
+        "seat": 2,
+        "type": 0,
+        "resourceName": "icon_heal",
+        "description": "治疗",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "heal",
+                "param0": 1.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 1
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 1
+            }
+        ]
+    },
+    {
+        "id": 113,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 3,
+        "seat": 2,
+        "type": 0,
+        "resourceName": "icon_attack",
+        "description": "攻击",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "attack",
+                "param0": 1.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 1
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 1
+            }
+        ]
+    },
+    {
+        "id": 114,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 3,
+        "seat": 2,
+        "type": 0,
+        "resourceName": "icon_refresh",
+        "description": "获得一次刷新机会",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "refresh",
+                "param0": 1.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 1
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 1
+            }
+        ]
+    },
+    {
+        "id": 115,
+        "name": 0.0,
+        "rarity": 1,
+        "price": 6,
+        "seat": 2,
+        "type": 0,
+        "resourceName": "icon_critical",
+        "description": "增加暴击率",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "critical_probability",
+                "param0": 0.05,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 2
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 2
+            }
+        ]
+    },
+    {
+        "id": 116,
+        "name": 0.0,
+        "rarity": 1,
+        "price": 6,
+        "seat": 2,
+        "type": 0,
+        "resourceName": "icon_switch",
+        "description": "结果移动,0左边，1右边",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "arrow",
+                "param0": 0.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 2
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 2
+            }
+        ]
+    },
+    {
+        "id": 117,
+        "name": 0.0,
+        "rarity": 1,
+        "price": 6,
+        "seat": 2,
+        "type": 0,
+        "resourceName": "icon_switch",
+        "description": "结果移动,0左边，1右边",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "arrow",
+                "param0": 1.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 2
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 2
+            }
+        ]
+    },
+    {
+        "id": 118,
+        "name": 0.0,
+        "rarity": 2,
+        "price": 10,
+        "seat": 2,
+        "type": 0,
+        "resourceName": "icon_switch",
+        "description": "触发场地y的效果",
+        "activeAbilities": [
+            {
+                "charge": 2,
+                "type": "effection_trigger",
+                "param0": 8.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 3
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 3
+            }
+        ]
+    },
+    {
+        "id": 119,
+        "name": 0.0,
+        "rarity": 2,
+        "price": 10,
+        "seat": 2,
+        "type": 0,
+        "resourceName": "icon_switch",
+        "description": "场地x与y互换",
+        "activeAbilities": [
+            {
+                "charge": 4,
+                "type": "effection_change",
+                "param0": 1.0,
+                "param1": 12.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 3
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 3
+            }
+        ]
+    },
+    {
+        "id": 120,
+        "name": 0.0,
+        "rarity": 2,
+        "price": 10,
+        "seat": 2,
+        "type": 0,
+        "resourceName": "icon_refresh",
+        "description": "获得重新投掷的机会",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "reroll",
+                "param0": 1.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 3
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 3
+            }
+        ]
+    },
+    {
+        "id": 121,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 3,
+        "seat": 3,
+        "type": 0,
+        "resourceName": "icon_addcoin",
+        "description": "获得金币",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "money",
+                "param0": 1.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 1
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 1
+            }
+        ]
+    },
+    {
+        "id": 122,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 3,
+        "seat": 3,
+        "type": 0,
+        "resourceName": "icon_heal",
+        "description": "治疗",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "heal",
+                "param0": 1.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 1
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 1
+            }
+        ]
+    },
+    {
+        "id": 123,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 3,
+        "seat": 3,
+        "type": 0,
+        "resourceName": "icon_attack",
+        "description": "攻击",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "attack",
+                "param0": 1.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 1
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 1
+            }
+        ]
+    },
+    {
+        "id": 124,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 3,
+        "seat": 3,
+        "type": 0,
+        "resourceName": "icon_refresh",
+        "description": "获得一次刷新机会",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "refresh",
+                "param0": 1.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 1
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 1
+            }
+        ]
+    },
+    {
+        "id": 125,
+        "name": 0.0,
+        "rarity": 1,
+        "price": 6,
+        "seat": 3,
+        "type": 0,
+        "resourceName": "icon_refresh",
+        "description": "获得重新投掷的机会",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "reroll",
+                "param0": 1.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 2
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 2
+            }
+        ]
+    },
+    {
+        "id": 126,
+        "name": 0.0,
+        "rarity": 1,
+        "price": 6,
+        "seat": 3,
+        "type": 0,
+        "resourceName": "icon_switch",
+        "description": "场地x与y互换",
+        "activeAbilities": [
+            {
+                "charge": 4,
+                "type": "effection_change",
+                "param0": 5.0,
+                "param1": 7.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 2
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 2
+            }
+        ]
+    },
+    {
+        "id": 127,
+        "name": 0.0,
+        "rarity": 1,
+        "price": 6,
+        "seat": 3,
+        "type": 0,
+        "resourceName": "icon_blood",
+        "description": "给boss挂流血层数",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "effectioin_blood",
+                "param0": 4.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 2
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 2
+            }
+        ]
+    },
+    {
+        "id": 128,
+        "name": 0.0,
+        "rarity": 2,
+        "price": 10,
+        "seat": 3,
+        "type": 0,
+        "resourceName": "icon_addcard",
+        "description": "获得一张等级3的牌",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "obtainlevel",
+                "param0": 1.0,
+                "param1": 3.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 3
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 3
+            }
+        ]
+    },
+    {
+        "id": 129,
+        "name": 0.0,
+        "rarity": 2,
+        "price": 10,
+        "seat": 3,
+        "type": 0,
+        "resourceName": "icon_switch",
+        "description": "结果移动,0左边，1右边",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "arrow",
+                "param0": 0.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 3
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 3
+            }
+        ]
+    },
+    {
+        "id": 130,
+        "name": 0.0,
+        "rarity": 2,
+        "price": 10,
+        "seat": 3,
+        "type": 0,
+        "resourceName": "icon_switch",
+        "description": "结果移动,0左边，1右边",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "arrow",
+                "param0": 1.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 3
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 3
+            }
+        ]
+    },
+    {
+        "id": 131,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 3,
+        "seat": 4,
+        "type": 0,
+        "resourceName": "icon_addcoin",
+        "description": "获得金币",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "money",
+                "param0": 1.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 1
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 1
+            }
+        ]
+    },
+    {
+        "id": 132,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 3,
+        "seat": 4,
+        "type": 0,
+        "resourceName": "icon_heal",
+        "description": "治疗",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "heal",
+                "param0": 1.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 1
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 1
+            }
+        ]
+    },
+    {
+        "id": 133,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 3,
+        "seat": 4,
+        "type": 0,
+        "resourceName": "icon_attack",
+        "description": "攻击",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "attack",
+                "param0": 1.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 1
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 1
+            }
+        ]
+    },
+    {
+        "id": 134,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 3,
+        "seat": 4,
+        "type": 0,
+        "resourceName": "icon_refresh",
+        "description": "获得一次刷新机会",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "refresh",
+                "param0": 1.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 1
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 1
+            }
+        ]
+    },
+    {
+        "id": 135,
+        "name": 0.0,
+        "rarity": 1,
+        "price": 6,
+        "seat": 4,
+        "type": 0,
+        "resourceName": "icon_refresh",
+        "description": "获得重新投掷的机会",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "reroll",
+                "param0": 1.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 2
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 2
+            }
+        ]
+    },
+    {
+        "id": 136,
+        "name": 0.0,
+        "rarity": 1,
+        "price": 6,
+        "seat": 4,
+        "type": 0,
+        "resourceName": "icon_switch",
+        "description": "场地x与y互换",
+        "activeAbilities": [
+            {
+                "charge": 4,
+                "type": "effection_change",
+                "param0": 3.0,
+                "param1": 9.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 2
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 2
+            }
+        ]
+    },
+    {
+        "id": 137,
+        "name": 0.0,
+        "rarity": 1,
+        "price": 6,
+        "seat": 4,
+        "type": 0,
+        "resourceName": "icon_blood",
+        "description": "给boss挂流血层数",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "effectioin_blood",
+                "param0": 4.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 2
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 2
+            }
+        ]
+    },
+    {
+        "id": 138,
+        "name": 0.0,
+        "rarity": 2,
+        "price": 10,
+        "seat": 4,
+        "type": 0,
+        "resourceName": "icon_addcard",
+        "description": "获得一张等级2的牌",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "obtainlevel",
+                "param0": 1.0,
+                "param1": 2.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 3
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 3
+            }
+        ]
+    },
+    {
+        "id": 139,
+        "name": 0.0,
+        "rarity": 2,
+        "price": 10,
+        "seat": 4,
+        "type": 0,
+        "resourceName": "icon_switch",
+        "description": "结果移动,0左边，1右边",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "arrow",
+                "param0": 0.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 3
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 3
+            }
+        ]
+    },
+    {
+        "id": 140,
+        "name": 0.0,
+        "rarity": 2,
+        "price": 10,
+        "seat": 4,
+        "type": 0,
+        "resourceName": "icon_switch",
+        "description": "结果移动,0左边，1右边",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "arrow",
+                "param0": 1.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 3
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 3
+            }
+        ]
+    },
+    {
+        "id": 141,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 3,
+        "seat": 5,
+        "type": 0,
+        "resourceName": "icon_addcoin",
+        "description": "获得金币",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "money",
+                "param0": 1.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 1
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 1
+            }
+        ]
+    },
+    {
+        "id": 142,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 3,
+        "seat": 5,
+        "type": 0,
+        "resourceName": "icon_heal",
+        "description": "治疗",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "heal",
+                "param0": 1.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 1
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 1
+            }
+        ]
+    },
+    {
+        "id": 143,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 3,
+        "seat": 5,
+        "type": 0,
+        "resourceName": "icon_attack",
+        "description": "攻击",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "attack",
+                "param0": 1.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 1
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 1
+            }
+        ]
+    },
+    {
+        "id": 144,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 3,
+        "seat": 5,
+        "type": 0,
+        "resourceName": "icon_refresh",
+        "description": "获得一次刷新机会",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "refresh",
+                "param0": 1.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 1
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 1
+            }
+        ]
+    },
+    {
+        "id": 145,
+        "name": 0.0,
+        "rarity": 1,
+        "price": 6,
+        "seat": 5,
+        "type": 0,
+        "resourceName": "icon_dice",
+        "description": "boss下一次投掷必定被2整除",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "effection_Lead",
+                "param0": 2.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 2
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 2
+            }
+        ]
+    },
+    {
+        "id": 146,
+        "name": 0.0,
+        "rarity": 1,
+        "price": 6,
+        "seat": 4,
+        "type": 0,
+        "resourceName": "icon_blood",
+        "description": "给boss挂流血层数",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "effectioin_blood",
+                "param0": 2.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 2
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 2
+            }
+        ]
+    },
+    {
+        "id": 147,
+        "name": 0.0,
+        "rarity": 1,
+        "price": 6,
+        "seat": 5,
+        "type": 0,
+        "resourceName": "icon_refresh",
+        "description": "获得重新投掷的机会",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "reroll",
+                "param0": 1.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 2
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 2
+            }
+        ]
+    },
+    {
+        "id": 148,
+        "name": 0.0,
+        "rarity": 2,
+        "price": 10,
+        "seat": 5,
+        "type": 0,
+        "resourceName": "icon_blood",
+        "description": "攻击吸血",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "effection_blood_drinking",
+                "param0": 2.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 3
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 3
+            }
+        ]
+    },
+    {
+        "id": 149,
+        "name": 0.0,
+        "rarity": 2,
+        "price": 10,
+        "seat": 5,
+        "type": 0,
+        "resourceName": "icon_switch",
+        "description": "结果移动,0左边，1右边",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "arrow",
+                "param0": 0.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 3
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 3
+            }
+        ]
+    },
+    {
+        "id": 150,
+        "name": 0.0,
+        "rarity": 2,
+        "price": 10,
+        "seat": 5,
+        "type": 0,
+        "resourceName": "icon_switch",
+        "description": "结果移动,0左边，1右边",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "arrow",
+                "param0": 1.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 3
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 3
+            }
+        ]
+    },
+    {
+        "id": 151,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 3,
+        "seat": 6,
+        "type": 0,
+        "resourceName": "icon_addcoin",
+        "description": "获得金币",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "money",
+                "param0": 1.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 1
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 1
+            }
+        ]
+    },
+    {
+        "id": 152,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 3,
+        "seat": 6,
+        "type": 0,
+        "resourceName": "icon_heal",
+        "description": "治疗",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "heal",
+                "param0": 1.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 1
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 1
+            }
+        ]
+    },
+    {
+        "id": 153,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 3,
+        "seat": 6,
+        "type": 0,
+        "resourceName": "icon_attack",
+        "description": "攻击",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "attack",
+                "param0": 1.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 1
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 1
+            }
+        ]
+    },
+    {
+        "id": 154,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 3,
+        "seat": 6,
+        "type": 0,
+        "resourceName": "icon_refresh",
+        "description": "获得一次刷新机会",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "refresh",
+                "param0": 1.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 1
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 1
+            }
+        ]
+    },
+    {
+        "id": 155,
+        "name": 0.0,
+        "rarity": 1,
+        "price": 6,
+        "seat": 6,
+        "type": 0,
+        "resourceName": "icon_dice",
+        "description": "boss下一次投掷必定小于等于6",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "effection_Lead_small",
+                "param0": 6.0,
+                "param1": 1.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 2
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 2
+            }
+        ]
+    },
+    {
+        "id": 156,
+        "name": 0.0,
+        "rarity": 1,
+        "price": 6,
+        "seat": 6,
+        "type": 0,
+        "resourceName": "icon_dice",
+        "description": "boss下一次投掷必定大于6",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "effection_Lead_small",
+                "param0": 6.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 2
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 2
+            }
+        ]
+    },
+    {
+        "id": 157,
+        "name": 0.0,
+        "rarity": 1,
+        "price": 6,
+        "seat": 6,
+        "type": 0,
+        "resourceName": "icon_dice",
+        "description": "boss下一次投掷必定被2整除",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "effection_Lead",
+                "param0": 2.0,
+                "param1": 1.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 2
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 2
+            }
+        ]
+    },
+    {
+        "id": 158,
+        "name": 0.0,
+        "rarity": 2,
+        "price": 10,
+        "seat": 6,
+        "type": 0,
+        "resourceName": "icon_blood",
+        "description": "攻击吸血",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "effection_blood_drinking",
+                "param0": 2.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 3
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 3
+            }
+        ]
+    },
+    {
+        "id": 159,
+        "name": 0.0,
+        "rarity": 2,
+        "price": 10,
+        "seat": 6,
+        "type": 0,
+        "resourceName": "icon_switch",
+        "description": "结果移动,0左边，1右边",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "arrow",
+                "param0": 0.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 3
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 3
+            }
+        ]
+    },
+    {
+        "id": 160,
+        "name": 0.0,
+        "rarity": 2,
+        "price": 10,
+        "seat": 6,
+        "type": 0,
+        "resourceName": "icon_switch",
+        "description": "结果移动,0左边，1右边",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "arrow",
+                "param0": 1.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 3
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 3
+            }
+        ]
+    },
+    {
+        "id": 161,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 5,
+        "seat": 7,
+        "type": 0,
+        "resourceName": "icon_addcoin",
+        "description": "获得金币",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "money",
+                "param0": 2.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 2
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 2
+            }
+        ]
+    },
+    {
+        "id": 162,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 5,
+        "seat": 7,
+        "type": 0,
+        "resourceName": "icon_heal",
+        "description": "治疗",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "heal",
+                "param0": 2.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 2
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 2
+            }
+        ]
+    },
+    {
+        "id": 163,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 5,
+        "seat": 7,
+        "type": 0,
+        "resourceName": "icon_attack",
+        "description": "攻击",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "attack",
+                "param0": 2.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 2
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 2
+            }
+        ]
+    },
+    {
+        "id": 164,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 5,
+        "seat": 7,
+        "type": 0,
+        "resourceName": "icon_addcard",
+        "description": "可再次购买等级1的牌",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "buylevel",
+                "param0": 0.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 2
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 2
+            }
+        ]
+    },
+    {
+        "id": 165,
+        "name": 0.0,
+        "rarity": 1,
+        "price": 10,
+        "seat": 7,
+        "type": 0,
+        "resourceName": "icon_coincrit",
+        "description": "获得金币可以暴击buff",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "buff_coin",
+                "param0": 2.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 3
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 3
+            }
+        ]
+    },
+    {
+        "id": 166,
+        "name": 0.0,
+        "rarity": 1,
+        "price": 10,
+        "seat": 7,
+        "type": 0,
+        "resourceName": "icon_dice",
+        "description": "boss下一次投掷必定被2整除",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "effection_Lead",
+                "param0": 2.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 3
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 3
+            }
+        ]
+    },
+    {
+        "id": 167,
+        "name": 0.0,
+        "rarity": 1,
+        "price": 10,
+        "seat": 7,
+        "type": 0,
+        "resourceName": "icon_blood",
+        "description": "攻击吸血",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "effection_blood_drinking",
+                "param0": 4.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 3
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 3
+            }
+        ]
+    },
+    {
+        "id": 168,
+        "name": 0.0,
+        "rarity": 2,
+        "price": 16,
+        "seat": 7,
+        "type": 0,
+        "resourceName": "icon_blood",
+        "description": "每受到1次伤害，给boss挂1层流血",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "buff_hurt_blood",
+                "param0": 1.0,
+                "param1": 1.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 4
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 4
+            }
+        ]
+    },
+    {
+        "id": 169,
+        "name": 0.0,
+        "rarity": 2,
+        "price": 16,
+        "seat": 7,
+        "type": 0,
+        "resourceName": "icon_switch",
+        "description": "结果移动,0左边，1右边",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "arrow",
+                "param0": 0.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 4
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 4
+            }
+        ]
+    },
+    {
+        "id": 170,
+        "name": 0.0,
+        "rarity": 2,
+        "price": 16,
+        "seat": 7,
+        "type": 0,
+        "resourceName": "icon_switch",
+        "description": "结果移动,0左边，1右边",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "arrow",
+                "param0": 1.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 4
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 4
+            }
+        ]
+    },
+    {
+        "id": 171,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 5,
+        "seat": 8,
+        "type": 0,
+        "resourceName": "icon_addcoin",
+        "description": "获得金币",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "money",
+                "param0": 2.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 2
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 2
+            }
+        ]
+    },
+    {
+        "id": 172,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 5,
+        "seat": 8,
+        "type": 0,
+        "resourceName": "icon_heal",
+        "description": "治疗",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "heal",
+                "param0": 2.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 2
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 2
+            }
+        ]
+    },
+    {
+        "id": 173,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 5,
+        "seat": 8,
+        "type": 0,
+        "resourceName": "icon_attack",
+        "description": "攻击",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "attack",
+                "param0": 2.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 2
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 2
+            }
+        ]
+    },
+    {
+        "id": 174,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 5,
+        "seat": 8,
+        "type": 0,
+        "resourceName": "icon_blood",
+        "description": "攻击吸血",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "effection_blood_drinking",
+                "param0": 1.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 2
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 2
+            }
+        ]
+    },
+    {
+        "id": 175,
+        "name": 0.0,
+        "rarity": 1,
+        "price": 10,
+        "seat": 8,
+        "type": 0,
+        "resourceName": "icon_coincrit",
+        "description": "获得金币可以暴击buff",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "buff_coin",
+                "param0": 2.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 3
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 3
+            }
+        ]
+    },
+    {
+        "id": 176,
+        "name": 0.0,
+        "rarity": 1,
+        "price": 10,
+        "seat": 8,
+        "type": 0,
+        "resourceName": "icon_heal",
+        "description": "治疗增加",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "buff_heal",
+                "param0": 2.0,
+                "param1": 2.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 3
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 3
+            }
+        ]
+    },
+    {
+        "id": 177,
+        "name": 0.0,
+        "rarity": 1,
+        "price": 10,
+        "seat": 8,
+        "type": 0,
+        "resourceName": "icon_critical",
+        "description": "增加暴击伤害",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "critical_multiple",
+                "param0": 0.2,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 3
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 3
+            }
+        ]
+    },
+    {
+        "id": 178,
+        "name": 0.0,
+        "rarity": 2,
+        "price": 16,
+        "seat": 8,
+        "type": 0,
+        "resourceName": "icon_blood",
+        "description": "每受到1次伤害，给boss挂1层流血",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "buff_hurt_blood",
+                "param0": 1.0,
+                "param1": 1.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 4
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 4
+            }
+        ]
+    },
+    {
+        "id": 179,
+        "name": 0.0,
+        "rarity": 2,
+        "price": 16,
+        "seat": 8,
+        "type": 0,
+        "resourceName": "icon_switch",
+        "description": "结果移动,0左边，1右边",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "arrow",
+                "param0": 0.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 4
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 4
+            }
+        ]
+    },
+    {
+        "id": 180,
+        "name": 0.0,
+        "rarity": 2,
+        "price": 16,
+        "seat": 8,
+        "type": 0,
+        "resourceName": "icon_switch",
+        "description": "结果移动,0左边，1右边",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "arrow",
+                "param0": 1.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 4
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 4
+            }
+        ]
+    },
+    {
+        "id": 181,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 5,
+        "seat": 9,
+        "type": 0,
+        "resourceName": "icon_addcoin",
+        "description": "获得金币",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "money",
+                "param0": 2.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 2
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 2
+            }
+        ]
+    },
+    {
+        "id": 182,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 5,
+        "seat": 9,
+        "type": 0,
+        "resourceName": "icon_heal",
+        "description": "治疗",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "heal",
+                "param0": 2.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 2
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 2
+            }
+        ]
+    },
+    {
+        "id": 183,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 5,
+        "seat": 9,
+        "type": 0,
+        "resourceName": "icon_attack",
+        "description": "攻击",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "attack",
+                "param0": 2.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 2
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 2
+            }
+        ]
+    },
+    {
+        "id": 184,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 5,
+        "seat": 9,
+        "type": 0,
+        "resourceName": "icon_addcard",
+        "description": "可再次购买等级2的牌",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "buylevel",
+                "param0": 1.0,
+                "param1": 2.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 2
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 2
+            }
+        ]
+    },
+    {
+        "id": 185,
+        "name": 0.0,
+        "rarity": 1,
+        "price": 10,
+        "seat": 9,
+        "type": 0,
+        "resourceName": "icon_coincrit",
+        "description": "获得金币可以暴击buff",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "buff_coin",
+                "param0": 2.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 3
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 3
+            }
+        ]
+    },
+    {
+        "id": 186,
+        "name": 0.0,
+        "rarity": 1,
+        "price": 10,
+        "seat": 9,
+        "type": 0,
+        "resourceName": "icon_critical",
+        "description": "每受到1次攻击增加1次暴击率",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "buff_hurt_critical",
+                "param0": 1.0,
+                "param1": 1.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 3
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 3
+            }
+        ]
+    },
+    {
+        "id": 187,
+        "name": 0.0,
+        "rarity": 1,
+        "price": 10,
+        "seat": 9,
+        "type": 0,
+        "resourceName": "icon_refresh",
+        "description": "获得重新投掷的机会",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "reroll",
+                "param0": 1.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 3
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 3
+            }
+        ]
+    },
+    {
+        "id": 188,
+        "name": 0.0,
+        "rarity": 2,
+        "price": 16,
+        "seat": 9,
+        "type": 0,
+        "resourceName": "icon_blood",
+        "description": "每受到1次伤害，给boss挂1层流血",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "buff_hurt_blood",
+                "param0": 1.0,
+                "param1": 1.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 4
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 4
+            }
+        ]
+    },
+    {
+        "id": 189,
+        "name": 0.0,
+        "rarity": 2,
+        "price": 16,
+        "seat": 9,
+        "type": 0,
+        "resourceName": "icon_switch",
+        "description": "结果移动,0左边，1右边",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "arrow",
+                "param0": 0.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 4
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 4
+            }
+        ]
+    },
+    {
+        "id": 190,
+        "name": 0.0,
+        "rarity": 2,
+        "price": 16,
+        "seat": 9,
+        "type": 0,
+        "resourceName": "icon_switch",
+        "description": "结果移动,0左边，1右边",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "arrow",
+                "param0": 1.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 4
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 4
+            }
+        ]
+    },
+    {
+        "id": 191,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 5,
+        "seat": 10,
+        "type": 0,
+        "resourceName": "icon_addcoin",
+        "description": "获得金币",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "money",
+                "param0": 2.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 2
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 2
+            }
+        ]
+    },
+    {
+        "id": 192,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 5,
+        "seat": 10,
+        "type": 0,
+        "resourceName": "icon_heal",
+        "description": "治疗",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "heal",
+                "param0": 0.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 2
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 2
+            }
+        ]
+    },
+    {
+        "id": 193,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 5,
+        "seat": 10,
+        "type": 0,
+        "resourceName": "icon_attack",
+        "description": "攻击",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "attack",
+                "param0": 0.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 2
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 2
+            }
+        ]
+    },
+    {
+        "id": 194,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 5,
+        "seat": 10,
+        "type": 0,
+        "resourceName": "icon_addcard",
+        "description": "可再次购买等级2的牌",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "buylevel",
+                "param0": 2.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 2
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 2
+            }
+        ]
+    },
+    {
+        "id": 195,
+        "name": 0.0,
+        "rarity": 1,
+        "price": 10,
+        "seat": 10,
+        "type": 0,
+        "resourceName": "icon_critical",
+        "description": "每受到1次攻击增加1次暴击率",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "buff_hurt_critical",
+                "param0": 1.0,
+                "param1": 1.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 3
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 3
+            }
+        ]
+    },
+    {
+        "id": 196,
+        "name": 0.0,
+        "rarity": 1,
+        "price": 10,
+        "seat": 10,
+        "type": 0,
+        "resourceName": "icon_refresh",
+        "description": "获得重新投掷的机会",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "reroll",
+                "param0": 1.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 3
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 3
+            }
+        ]
+    },
+    {
+        "id": 197,
+        "name": 0.0,
+        "rarity": 1,
+        "price": 10,
+        "seat": 10,
+        "type": 0,
+        "resourceName": "icon_critical",
+        "description": "增加暴击伤害",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "critical_multiple",
+                "param0": 0.2,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 3
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 3
+            }
+        ]
+    },
+    {
+        "id": 198,
+        "name": 0.0,
+        "rarity": 2,
+        "price": 16,
+        "seat": 10,
+        "type": 0,
+        "resourceName": "icon_heal",
+        "description": "免疫伤害次数",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "invincible_times",
+                "param0": 2.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 4
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 4
+            }
+        ]
+    },
+    {
+        "id": 199,
+        "name": 0.0,
+        "rarity": 2,
+        "price": 16,
+        "seat": 10,
+        "type": 0,
+        "resourceName": "icon_switch",
+        "description": "结果移动,0左边，1右边",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "arrow",
+                "param0": 0.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 4
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 4
+            }
+        ]
+    },
+    {
+        "id": 200,
+        "name": 0.0,
+        "rarity": 2,
+        "price": 16,
+        "seat": 10,
+        "type": 0,
+        "resourceName": "icon_switch",
+        "description": "结果移动,0左边，1右边",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "arrow",
+                "param0": 1.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 4
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 4
+            }
+        ]
+    },
+    {
+        "id": 201,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 5,
+        "seat": 11,
+        "type": 0,
+        "resourceName": "icon_addcoin",
+        "description": "获得金币",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "money",
+                "param0": 2.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 2
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 2
+            }
+        ]
+    },
+    {
+        "id": 202,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 5,
+        "seat": 11,
+        "type": 0,
+        "resourceName": "icon_heal",
+        "description": "治疗",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "heal",
+                "param0": 0.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 2
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 2
+            }
+        ]
+    },
+    {
+        "id": 203,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 5,
+        "seat": 11,
+        "type": 0,
+        "resourceName": "icon_attack",
+        "description": "攻击",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "attack",
+                "param0": 0.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 2
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 2
+            }
+        ]
+    },
+    {
+        "id": 204,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 5,
+        "seat": 11,
+        "type": 0,
+        "resourceName": "icon_addcard",
+        "description": "可再次购买等级2的牌",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "buylevel",
+                "param0": 2.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 2
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 2
+            }
+        ]
+    },
+    {
+        "id": 205,
+        "name": 0.0,
+        "rarity": 1,
+        "price": 10,
+        "seat": 11,
+        "type": 0,
+        "resourceName": "icon_critical",
+        "description": "获得伤害增加buff",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "passive_attack_buff",
+                "param0": 1.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 3
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 3
+            }
+        ]
+    },
+    {
+        "id": 206,
+        "name": 0.0,
+        "rarity": 1,
+        "price": 10,
+        "seat": 11,
+        "type": 0,
+        "resourceName": "icon_switch",
+        "description": "结果移动,0左边，1右边",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "arrow",
+                "param0": 0.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 3
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 3
+            }
+        ]
+    },
+    {
+        "id": 207,
+        "name": 0.0,
+        "rarity": 1,
+        "price": 10,
+        "seat": 11,
+        "type": 0,
+        "resourceName": "icon_switch",
+        "description": "结果移动,0左边，1右边",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "arrow",
+                "param0": 1.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 3
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 3
+            }
+        ]
+    },
+    {
+        "id": 208,
+        "name": 0.0,
+        "rarity": 2,
+        "price": 16,
+        "seat": 11,
+        "type": 0,
+        "resourceName": "icon_critical",
+        "description": "获得穿刺效果，默认持续2回合",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "buff_puncture",
+                "param0": 2.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 4
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 4
+            }
+        ]
+    },
+    {
+        "id": 209,
+        "name": 0.0,
+        "rarity": 2,
+        "price": 16,
+        "seat": 11,
+        "type": 0,
+        "resourceName": "icon_dice",
+        "description": "获得buff,每受到一次攻击，获得一次重新投掷的机会",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "buff_hurt_reroll",
+                "param0": 1.0,
+                "param1": 1.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 4
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 4
+            }
+        ]
+    },
+    {
+        "id": 210,
+        "name": 0.0,
+        "rarity": 2,
+        "price": 16,
+        "seat": 11,
+        "type": 0,
+        "resourceName": "icon_heal",
+        "description": "免疫伤害次数",
+        "activeAbilities": [
+            {
+                "charge": 2,
+                "type": "invincible_times",
+                "param0": 2.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 4
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 4
+            }
+        ]
+    },
+    {
+        "id": 211,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 5,
+        "seat": 12,
+        "type": 0,
+        "resourceName": "icon_addcoin",
+        "description": "获得金币",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "money",
+                "param0": 2.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 2
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 2
+            }
+        ]
+    },
+    {
+        "id": 212,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 5,
+        "seat": 12,
+        "type": 0,
+        "resourceName": "icon_heal",
+        "description": "治疗",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "heal",
+                "param0": 2.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 2
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 2
+            }
+        ]
+    },
+    {
+        "id": 213,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 5,
+        "seat": 12,
+        "type": 0,
+        "resourceName": "icon_attack",
+        "description": "攻击",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "attack",
+                "param0": 2.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 2
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 2
+            }
+        ]
+    },
+    {
+        "id": 214,
+        "name": 0.0,
+        "rarity": 0,
+        "price": 5,
+        "seat": 12,
+        "type": 0,
+        "resourceName": "icon_addcard",
+        "description": "可再次购买等级2的牌",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "buylevel",
+                "param0": 2.0,
+                "param1": 2.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 2
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 2
+            }
+        ]
+    },
+    {
+        "id": 215,
+        "name": 0.0,
+        "rarity": 1,
+        "price": 10,
+        "seat": 12,
+        "type": 0,
+        "resourceName": "icon_critical",
+        "description": "获得伤害增加buff",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "passive_attack_buff",
+                "param0": 1.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 3
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 3
+            }
+        ]
+    },
+    {
+        "id": 216,
+        "name": 0.0,
+        "rarity": 1,
+        "price": 10,
+        "seat": 12,
+        "type": 0,
+        "resourceName": "icon_switch",
+        "description": "结果移动,0左边，1右边",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "arrow",
+                "param0": 0.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 3
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 3
+            }
+        ]
+    },
+    {
+        "id": 217,
+        "name": 0.0,
+        "rarity": 1,
+        "price": 10,
+        "seat": 12,
+        "type": 0,
+        "resourceName": "icon_switch",
+        "description": "结果移动,0左边，1右边",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "arrow",
+                "param0": 1.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 3
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 3
+            }
+        ]
+    },
+    {
+        "id": 218,
+        "name": 0.0,
+        "rarity": 2,
+        "price": 16,
+        "seat": 12,
+        "type": 0,
+        "resourceName": "icon_critical",
+        "description": "获得穿刺效果，默认持续2回合",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "buff_puncture",
+                "param0": 2.0,
+                "param1": 0.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 4
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 4
+            }
+        ]
+    },
+    {
+        "id": 219,
+        "name": 0.0,
+        "rarity": 2,
+        "price": 16,
+        "seat": 12,
+        "type": 0,
+        "resourceName": "icon_dice",
+        "description": "获得buff,每受到一次攻击，获得一次重新投掷的机会",
+        "activeAbilities": [
+            {
+                "charge": 0,
+                "type": "buff_hurt_reroll",
+                "param0": 1.0,
+                "param1": 1.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 4
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 4
+            }
+        ]
+    },
+    {
+        "id": 220,
+        "name": 0.0,
+        "rarity": 2,
+        "price": 16,
+        "seat": 12,
+        "type": 0,
+        "resourceName": "icon_critical",
+        "description": "获得buff，造成伤害翻倍",
+        "activeAbilities": [
+            {
+                "charge": 2,
+                "type": "buff_attack_twice",
+                "param0": 2.0,
+                "param1": 2.0
+            }
+        ],
+        "passiveAbilities": [
+            {
+                "type": "attack",
+                "param0": 4
+            },
+            {
+                "type": "money",
+                "param0": 1,
+                "param1": 4
+            }
+        ]
+    }
+
+    ]
+}

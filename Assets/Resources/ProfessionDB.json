@@ -1,0 +1,34 @@
+{
+    "professionList": [
+        {
+            "id": 1,
+            "name": "赌狗",
+            "description": "拥有较高的暴击率和暴击伤害",
+            "health": 30,
+            "critical_probability": 0,
+            "critical_multiple": 1.0,
+            "charge_times": 0,
+            "add_attack": 0
+        },
+        {
+            "id": 3,
+            "name": "黄牛",
+            "description": "每一回合造成的伤害递增",
+            "health": 50,
+            "critical_probability": 0,
+            "critical_multiple": 1,
+            "charge_times": 0,
+            "add_attack": 1
+        },
+        {
+            "id": 2,
+            "name": "酒鬼",
+            "description": "获得蓄能，蓄能完成后下一次伤害增加",
+            "health": 40,
+            "critical_probability": 0,
+            "critical_multiple": 1,
+            "charge_times": 5,
+            "add_attack": 0
+        }
+    ]
+}
