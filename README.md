@@ -12,7 +12,7 @@
   <img alt="Status" src="https://img.shields.io/badge/status-Game%20Jam%20prototype-orange"/>
 </p>
 
-> **给招聘方的一句话**：这是一个“完成度优先”的 Unity 客户端原型，重点展示状态机、事件总线、UI 框架、数据驱动配置与 Editor 工具，而不是一个商业级完整游戏。
+> 这是一个“完成度优先”的 Unity 客户端原型，重点展示状态机、事件总线、UI 框架、数据驱动配置与 Editor 工具，而不是一个商业级完整游戏。
 >
 > **English abstract** — Dice Hero is a turn-based single-player dice-engine prototype built with **Unity 2022.3 LTS** and **C#** during a company Game Jam. Each turn you roll two d6 and either activate the two matching card slots **separately** or **combine** them into one sum slot. Purchased cards become part of a 12-slot engine, while enemy dice trigger the player's passive cards — a boss-fight reinterpretation of the tabletop game *Space Base*. The codebase focuses on a small but complete client architecture: a state-machine game loop, a typed event bus, a cached UGUI framework, JSON-driven content, and a string-to-ability factory.
 
