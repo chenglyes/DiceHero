@@ -193,7 +193,7 @@ Assets/
 
 ### 直接下载（Windows）
 
-[**下载 Windows x64 构建**](https://github.com/chenglyes/DiceHero/releases/latest) —— 解压后运行 `Gj-DiceHero.exe`。Jam 原型，可能包含占位内容。
+[**下载 Windows x64 构建**](https://github.com/chenglyes/DiceHero/releases/tag/v0.1.0-jam) —— 解压后运行 `Gj-DiceHero.exe`。Jam 原型，可能包含占位内容。
 
 ### 用 Unity 打开
 
