@@ -191,6 +191,10 @@ Assets/
 
 ## 如何运行
 
+### 直接下载（Windows）
+
+[**下载 Windows x64 构建**](https://github.com/chenglyes/DiceHero/releases/latest) —— 解压后运行 `Gj-DiceHero.exe`。Jam 原型，可能包含占位内容。
+
 ### 用 Unity 打开
 
 1. 安装 **Unity 2022.3.62f3c1**（或任意 2022.3 LTS 版本）；
